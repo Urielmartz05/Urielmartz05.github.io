@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="geminiGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4285F4" />
+      <stop offset="50%" stop-color="#9B72CB" />
+      <stop offset="100%" stop-color="#D96570" />
+    </linearGradient>
+  </defs>
+  <!-- Gemini signature four-pointed star sparkle -->
+  <path d="M64 10 C64 42 86 64 118 64 C86 64 64 86 64 118 C64 86 42 64 10 64 C42 64 64 42 64 10 Z" fill="url(#geminiGrad)" />
+</svg>

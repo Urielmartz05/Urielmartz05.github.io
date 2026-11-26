@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <!-- Rich dark arcade gradient matching Dual-Game palette -->
+  <defs>
+    <linearGradient id="dualBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="50%" stop-color="#121d33" />
+      <stop offset="100%" stop-color="#162a45" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#dualBg)" />
+
+  <!-- Subtle ambient decorative circles in Dual-Game accents -->
+  <circle cx="220" cy="140" r="180" fill="#3ddc97" opacity="0.08" />
+  <circle cx="980" cy="460" r="200" fill="#4aa8ff" opacity="0.1" />
+
+  <!-- Crisp Gamepad / Controller Emblem centered in safe area -->
+  <g transform="translate(600, 210)">
+    <!-- Controller body -->
+    <path d="M-92,-48 H92 C122,-48 144,-24 148,10 L154,54 C156,74 140,88 122,84 C108,80 96,68 84,50 L72,34 H-72 L-84,50 C-96,68 -108,80 -122,84 C-140,88 -156,74 -154,54 L-148,10 C-144,-24 -122,-48 -92,-48 Z"
+          fill="#1b263b" stroke="#e8ecf4" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Left D-Pad in mint green (#3ddc97) -->
+    <rect x="-92" y="-12" width="44" height="14" rx="4" fill="#3ddc97" />
+    <rect x="-77" y="-27" width="14" height="44" rx="4" fill="#3ddc97" />
+
+    <!-- Right Action Buttons in electric blue (#4aa8ff) & mint (#3ddc97) -->
+    <circle cx="70" cy="-22" r="9" fill="#4aa8ff" />
+    <circle cx="92" cy="-2" r="9" fill="#3ddc97" />
+    <circle cx="70" cy="18" r="9" fill="#4aa8ff" />
+    <circle cx="48" cy="-2" r="9" fill="#3ddc97" />
+
+    <!-- Center Start/Select pills -->
+    <rect x="-18" y="-8" width="14" height="6" rx="3" fill="#8d97ab" />
+    <rect x="4" y="-8" width="14" height="6" rx="3" fill="#8d97ab" />
+  </g>
+
+  <!-- Wordmark Dual Game -->
+  <text x="600" y="382"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        font-family="'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+        font-size="112"
+        font-weight="800"
+        letter-spacing="5"
+        fill="#ffffff">Dual <tspan fill="#3ddc97">Game</tspan></text>
+
+  <!-- Subtitle pill badge -->
+  <g transform="translate(600, 468)">
+    <rect x="-185" y="-22" width="370" height="44" rx="22" fill="rgba(74, 168, 255, 0.14)" stroke="#4aa8ff" stroke-width="1.5" />
+    <text x="0" y="2"
+          text-anchor="middle"
+          dominant-baseline="middle"
+          font-family="'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+          font-size="18"
+          font-weight="600"
+          letter-spacing="4"
+          fill="#4aa8ff">MULTIPLAYER HUB</text>
+  </g>
+</svg>
